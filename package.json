@@ -5,6 +5,6 @@
 		"build": "wp-scripts build"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^26.14.0"
+		"@wordpress/scripts": "^30.26.0"
 	}
 }
